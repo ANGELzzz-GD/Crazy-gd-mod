@@ -1,0 +1,25 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "angelzzz.crazy-gd-mod",
+  "name": "Crazy GD Mod",
+  "version": "v1.0.0",
+  "developer": "ANGELzzz-GD",
+  "description": "Efectos random cada cierto tiempo",
+  "settings": {
+    "interval": {
+      "name": "Segundos entre efectos",
+      "type": "float",
+      "default": 10.0,
+      "min": 1.0,
+      "max": 60.0
+    },
+    "enabled": {
+      "name": "Activado",
+      "type": "bool",
+      "default": true
+    }
+  }
+}
